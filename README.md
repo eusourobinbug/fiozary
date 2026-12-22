@@ -6,9 +6,14 @@ O Fiozary é um aplicativo gratuito de crochê em português: aulas de pontos pa
 
 Meu plano maligno? Você não pagar nada.
 
+## ⬇️ Baixar ou usar online
+
+- **Usar online:** https://eusourobinbug.github.io/fiozary/
+- **Baixar:** [Fiozary 1.0.0](https://github.com/eusourobinbug/fiozary/releases/tag/v1.0.0) — baixe `Fiozary-1.0.0-web.zip` em **Assets**, extraia e abra `index.html`.
+
 ## Como usar
 
-A versão web será publicada a partir deste repositório. Enquanto o link público não entra aqui, dá para rodar no seu computador:
+Abra a [versão web](https://eusourobinbug.github.io/fiozary/) ou baixe o ZIP da release. Para rodar o código no seu computador:
 
 ```bash
 npm ci
