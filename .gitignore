@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.local
+.DS_Store
+# Dados de coleta do catálogo completo: fora desta versão reduzida (ver CONTEUDO.md)
+src/catalogo.json
+banco/
